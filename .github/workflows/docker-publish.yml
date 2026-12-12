@@ -34,6 +34,7 @@ jobs:
       matrix:
         version: [latest, beta]
     with:
+      enable-cache: true
       push: true
       matrix: '[{"runner":"ubuntu-24.04","platform":"linux/amd64"},{"runner":"ubuntu-24.04-arm","platform":"linux/arm64"}]'
       image: ghcr.io/${{ github.repository }}
